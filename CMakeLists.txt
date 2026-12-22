@@ -20,3 +20,4 @@ add_compile_options(
         -Wshadow
 )
 
+add_subdirectory(D10)
