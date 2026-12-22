@@ -27,6 +27,10 @@ int main() {
     std::vector<std::pair<int, int>> p;
     bool consistent = ResolutionMethod(disjuncts, id, result, p);
 
+    if (!consistent) {
+        return 1;
+    }
+
     std::ofstream latex("latex.txt");
 
     latex << "\\paragraph{Переменные}:\\\\\n";

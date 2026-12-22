@@ -194,7 +194,7 @@ struct Edge {
 
     Edge() : to(-1), id(-1) {}
 
-    Edge(int to, int id) : to(to), id(id) {}
+    Edge(int nto, int nid) : to(nto), id(nid) {}
 };
 
 std::vector<Disjunct> BuildKnf(const std::vector<std::vector<Edge>>& graph, int m,
@@ -203,7 +203,7 @@ std::vector<Disjunct> BuildKnf(const std::vector<std::vector<Edge>>& graph, int 
 
     std::vector<Disjunct> res;
     for (size_t v = 0; v < n; ++v) {
-        for (uint mask = 0; mask < (1 << graph[v].size()); ++mask) {
+        for (uint mask = 0; mask < (1u << graph[v].size()); ++mask) {
             if (std::popcount(mask) % 2 == col[v]) {
                 continue;
             }
