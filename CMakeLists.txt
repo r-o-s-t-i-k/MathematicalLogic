@@ -20,4 +20,5 @@ add_compile_options(
         -Wshadow
 )
 
+enable_testing()
 add_subdirectory(D10)
